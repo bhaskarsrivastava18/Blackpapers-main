@@ -1,0 +1,24 @@
+{
+  "id": "it-intern",
+  "title": "IT & Software Development Intern",
+  "department": "Engineering & IT",
+  "location": "Remote",
+  "type": "Internship",
+  "experience": "0-1 years (Fresher)",
+  "salary": "Stipend: ₹12,000 - ₹18,000 / month",
+  "about": "Are you passionate about building modern web applications? BlackPapers is looking for a talented IT Intern to join our engineering team. You will work directly on our Next.js platforms, internal compliance tools, and integrations, gaining real-world experience in a fast-growing tech environment.",
+  "requirements": [
+    "Currently pursuing or recently completed B.Tech, BCA, MCA, or a related technical degree.",
+    "Basic proficiency in HTML, CSS, JavaScript, and React.js.",
+    "Familiarity with Next.js and Tailwind CSS is a huge plus.",
+    "Understanding of version control (Git) and RESTful APIs.",
+    "Strong problem-solving skills and a passion for clean code."
+  ],
+  "responsibilities": [
+    "Assist in developing and maintaining frontend UI components using React and Tailwind.",
+    "Help debug issues and optimize application performance.",
+    "Write and maintain documentation for internal APIs and tools.",
+    "Collaborate with the senior engineers to implement new features for the client dashboard.",
+    "Participate in code reviews and daily engineering stand-ups."
+  ]
+}

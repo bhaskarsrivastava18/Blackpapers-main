@@ -1,0 +1,76 @@
+{
+  "title": "Tax Advisory Services",
+  "slug": "tax-advisory",
+  "description": "Expert tax planning and advisory services to optimize your tax liability and ensure compliance with Indian tax laws.",
+  "shortDescription": "Professional tax planning and compliance services",
+  "price": "Starting from ₹15,000",
+  "duration": "Ongoing Support",
+  "category": "Tax Services",
+  "features": [
+    "Income Tax Planning",
+    "GST Advisory",
+    "TDS Compliance",
+    "Tax Audit Support",
+    "Appeal & Litigation",
+    "International Taxation"
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Tax Assessment",
+      "description": "Comprehensive review of your current tax position and obligations"
+    },
+    {
+      "step": 2,
+      "title": "Strategy Development",
+      "description": "Create customized tax planning strategies to minimize liability"
+    },
+    {
+      "step": 3,
+      "title": "Implementation",
+      "description": "Execute tax planning strategies and ensure proper documentation"
+    },
+    {
+      "step": 4,
+      "title": "Ongoing Support",
+      "description": "Regular monitoring and updates based on changing tax laws"
+    }
+  ],
+  "documents": [
+    "PAN Card",
+    "Previous Year Tax Returns",
+    "Financial Statements",
+    "Investment Proofs",
+    "Bank Statements",
+    "Business Registration Documents"
+  ],
+  "benefits": [
+    "Minimize tax liability legally",
+    "Ensure compliance with tax laws",
+    "Avoid penalties and interest",
+    "Expert guidance on complex tax matters",
+    "Regular updates on tax law changes",
+    "Professional representation before authorities"
+  ],
+  "eligibility": [
+    "Individuals with taxable income",
+    "Businesses of all sizes",
+    "Non-resident Indians (NRIs)",
+    "Companies and LLPs",
+    "Trusts and Societies"
+  ],
+  "faqs": [
+    {
+      "question": "What is included in tax advisory services?",
+      "answer": "Our tax advisory services include income tax planning, GST compliance, TDS management, tax audit support, and representation before tax authorities."
+    },
+    {
+      "question": "How can tax planning help reduce my tax liability?",
+      "answer": "Through strategic investments, proper timing of income and expenses, and utilizing available deductions and exemptions under the Income Tax Act."
+    },
+    {
+      "question": "Do you provide support for tax audits?",
+      "answer": "Yes, we provide complete support during tax audits, including document preparation, representation before officers, and handling queries."
+    }
+  ]
+}

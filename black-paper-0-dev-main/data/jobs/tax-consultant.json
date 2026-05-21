@@ -1,0 +1,24 @@
+{
+  "id": "tax-consultant",
+  "title": "Tax Consultant",
+  "department": "Tax Advisory",
+  "location": "Delhi, NCR",
+  "type": "Full-time",
+  "experience": "3-5 years",
+  "salary": "₹8L - ₹12L per annum",
+  "about": "Join our fast-paced Tax Advisory team as a Consultant. You will work closely with businesses and high-net-worth individuals to optimize their tax structures, handle assessments, and ensure seamless GST and Income Tax compliance.",
+  "requirements": [
+    "CA/CPA/LLB qualification with 3-5 years of specialized experience in taxation.",
+    "In-depth knowledge of Direct and Indirect Tax laws in India.",
+    "Experience representing clients before tax authorities and appellate tribunals.",
+    "Strong analytical and problem-solving skills.",
+    "Excellent written and verbal communication."
+  ],
+  "responsibilities": [
+    "Prepare and file complex corporate tax returns and GST filings.",
+    "Conduct tax health checks and due diligence for corporate clients.",
+    "Draft responses to tax notices and handle assessment proceedings.",
+    "Provide tax planning advisory for domestic and cross-border transactions.",
+    "Stay updated with the latest amendments in tax laws and circulars."
+  ]
+}

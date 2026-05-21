@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "BlackPapers - Leading CA Firm in India | Company Registration & Tax Advisory",
+    "description": "BlackPapers is a leading Chartered Accountancy firm in India offering end-to-end financial and compliance services. Expert company registration, trademark filing, tax advisory, audit, and consultancy services.",
+    "keywords": "CA firm India, company registration, trademark filing, tax advisory, audit services, compliance, chartered accountant"
+  },
+  "hero": {
+    "badge": {
+      "text": "Leading CA Firm in India",
+      "icon": "shield"
+    },
+    "heading": "Your Trusted Partner for Financial Excellence",
+    "subheading": "BlackPapers offers end-to-end financial and compliance services. From company registration to tax advisory, we simplify complex regulatory processes to help your business grow with confidence.",
+    "cta": {
+      "primary": {
+        "text": "Start Your Journey",
+        "href": "/contact"
+      },
+      "secondary": {
+        "text": "Explore Services",
+        "href": "/services"
+      }
+    },
+    "trustIndicators": [
+      {
+        "icon": "users",
+        "value": "500+",
+        "label": "Happy Clients"
+      },
+      {
+        "icon": "award",
+        "value": "10+",
+        "label": "Years Experience"
+      },
+      {
+        "icon": "shield",
+        "value": "100%",
+        "label": "Compliance Rate"
+      }
+    ]
+  }
+}

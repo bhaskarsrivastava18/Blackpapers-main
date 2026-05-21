@@ -1,0 +1,69 @@
+{
+  "title": "Audit Services",
+  "slug": "audit-services",
+  "description": "Comprehensive audit services including statutory audit, internal audit, tax audit, and compliance audit for businesses of all sizes.",
+  "shortDescription": "Professional audit and assurance services",
+  "price": "Starting from ₹25,000",
+  "duration": "2-4 weeks",
+  "category": "Audit & Assurance",
+  "features": ["Statutory Audit", "Internal Audit", "Tax Audit", "GST Audit", "Compliance Audit", "Due Diligence"],
+  "process": [
+    {
+      "step": 1,
+      "title": "Planning & Risk Assessment",
+      "description": "Understand business operations and identify audit risks"
+    },
+    {
+      "step": 2,
+      "title": "Fieldwork & Testing",
+      "description": "Perform detailed testing of transactions and internal controls"
+    },
+    {
+      "step": 3,
+      "title": "Review & Analysis",
+      "description": "Analyze findings and prepare audit observations"
+    },
+    {
+      "step": 4,
+      "title": "Report & Recommendations",
+      "description": "Issue audit report with recommendations for improvement"
+    }
+  ],
+  "documents": [
+    "Books of Accounts",
+    "Financial Statements",
+    "Bank Statements",
+    "Vouchers & Supporting Documents",
+    "Tax Returns",
+    "Compliance Certificates"
+  ],
+  "benefits": [
+    "Ensure regulatory compliance",
+    "Identify operational inefficiencies",
+    "Strengthen internal controls",
+    "Build stakeholder confidence",
+    "Meet statutory requirements",
+    "Professional audit opinion"
+  ],
+  "eligibility": [
+    "Companies as per Companies Act",
+    "Businesses with turnover > ₹1 crore",
+    "Entities requiring compliance audit",
+    "Organizations seeking internal audit",
+    "Businesses undergoing due diligence"
+  ],
+  "faqs": [
+    {
+      "question": "When is statutory audit mandatory?",
+      "answer": "Statutory audit is mandatory for companies with turnover exceeding ₹1 crore or paid-up capital exceeding ₹50 lakhs."
+    },
+    {
+      "question": "What is the difference between statutory and internal audit?",
+      "answer": "Statutory audit is mandatory compliance requirement, while internal audit is voluntary process to improve internal controls and operations."
+    },
+    {
+      "question": "How long does an audit take?",
+      "answer": "Audit duration depends on business size and complexity, typically ranging from 2-4 weeks for small to medium businesses."
+    }
+  ]
+}

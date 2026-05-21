@@ -1,0 +1,76 @@
+{
+  "title": "FSSAI Registration",
+  "slug": "fssai-registration",
+  "description": "Complete FSSAI food license registration services for food businesses to ensure compliance with food safety regulations.",
+  "shortDescription": "Food business license and safety compliance",
+  "price": "Starting from ₹8,000",
+  "duration": "15-30 days",
+  "category": "Licensing Services",
+  "features": [
+    "FSSAI Basic Registration",
+    "FSSAI State License",
+    "FSSAI Central License",
+    "Food Safety Compliance",
+    "License Renewal",
+    "Amendment Services"
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Business Assessment",
+      "description": "Evaluate food business type and determine appropriate license category"
+    },
+    {
+      "step": 2,
+      "title": "Document Preparation",
+      "description": "Prepare and verify all required documents for FSSAI application"
+    },
+    {
+      "step": 3,
+      "title": "Application Filing",
+      "description": "Submit application with FSSAI portal and track approval status"
+    },
+    {
+      "step": 4,
+      "title": "License Issuance",
+      "description": "Receive FSSAI license and provide compliance guidance"
+    }
+  ],
+  "documents": [
+    "Form B (Application Form)",
+    "Identity Proof",
+    "Address Proof",
+    "Food Safety Management Plan",
+    "NOC from Municipality",
+    "Water Test Report"
+  ],
+  "benefits": [
+    "Legal authorization to operate food business",
+    "Consumer trust and credibility",
+    "Compliance with food safety laws",
+    "Avoid penalties and closure",
+    "Access to government schemes",
+    "Professional license management"
+  ],
+  "eligibility": [
+    "Food manufacturers",
+    "Food traders and distributors",
+    "Restaurants and eateries",
+    "Food importers and exporters",
+    "Online food businesses"
+  ],
+  "faqs": [
+    {
+      "question": "What types of FSSAI licenses are available?",
+      "answer": "FSSAI offers Basic Registration (turnover up to ₹12 lakhs), State License (turnover ₹12 lakhs to ₹20 crores), and Central License (turnover above ₹20 crores or specific categories)."
+    },
+    {
+      "question": "How long is an FSSAI license valid?",
+      "answer": "FSSAI licenses are typically valid for 1-5 years depending on the category and can be renewed before expiry."
+    },
+    {
+      "question": "What happens if I operate without FSSAI license?",
+      "answer": "Operating without FSSAI license can result in penalties up to ₹5 lakhs, imprisonment, and closure of the food business."
+    }
+  ]
+}

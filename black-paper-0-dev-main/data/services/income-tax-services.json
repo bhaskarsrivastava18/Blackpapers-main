@@ -1,0 +1,76 @@
+{
+  "title": "Income Tax Services",
+  "slug": "income-tax-services",
+  "description": "Comprehensive income tax filing, planning, and compliance services for individuals and businesses.",
+  "shortDescription": "Complete income tax filing and planning",
+  "price": "Starting from ₹2,500",
+  "duration": "5-10 days",
+  "category": "Tax Services",
+  "features": [
+    "Income Tax Return Filing",
+    "Tax Planning & Optimization",
+    "TDS Return Filing",
+    "Tax Audit Services",
+    "Notice Handling",
+    "Refund Processing"
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Document Collection",
+      "description": "Gather all income documents, investment proofs, and tax-related papers"
+    },
+    {
+      "step": 2,
+      "title": "Tax Computation",
+      "description": "Calculate tax liability and identify available deductions"
+    },
+    {
+      "step": 3,
+      "title": "Return Preparation",
+      "description": "Prepare and review income tax return for accuracy"
+    },
+    {
+      "step": 4,
+      "title": "Filing & Follow-up",
+      "description": "File return online and handle any queries or refund processing"
+    }
+  ],
+  "documents": [
+    "Form 16/16A",
+    "Salary Slips",
+    "Bank Interest Certificates",
+    "Investment Proofs",
+    "Property Documents",
+    "Business Income Details"
+  ],
+  "benefits": [
+    "Maximize tax savings legally",
+    "Ensure accurate tax computation",
+    "Avoid penalties and interest",
+    "Professional tax return preparation",
+    "Expert guidance on deductions",
+    "Timely filing and compliance"
+  ],
+  "eligibility": [
+    "Salaried individuals",
+    "Business owners and professionals",
+    "Senior citizens",
+    "Non-resident Indians (NRIs)",
+    "Companies and firms"
+  ],
+  "faqs": [
+    {
+      "question": "What is the deadline for filing income tax returns?",
+      "answer": "For individuals, the deadline is July 31st of the assessment year. For businesses requiring audit, it's September 30th (extended to October 31st for FY 2023-24)."
+    },
+    {
+      "question": "Can I file returns for previous years?",
+      "answer": "Yes, belated returns can be filed within 2 years from the end of the relevant assessment year, but with applicable penalties and interest."
+    },
+    {
+      "question": "What deductions can I claim to reduce tax liability?",
+      "answer": "Common deductions include 80C (investments up to ₹1.5 lakhs), 80D (health insurance), HRA, home loan interest, and various business expenses for professionals."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Annual Compliances",
+  "slug": "annual-compliances",
+  "description": "Complete annual compliance services to ensure your business meets all statutory requirements and avoids penalties.",
+  "shortDescription": "Comprehensive annual compliance management",
+  "price": "Starting from ₹20,000",
+  "duration": "1-2 months",
+  "category": "Compliance Services",
+  "features": [
+    "Annual Return Filing",
+    "Financial Statement Filing",
+    "Board Meeting Compliance",
+    "Statutory Register Maintenance",
+    "ROC Compliance",
+    "Penalty Mitigation"
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Compliance Assessment",
+      "description": "Review current compliance status and identify pending requirements"
+    },
+    {
+      "step": 2,
+      "title": "Document Preparation",
+      "description": "Prepare all necessary forms and financial statements"
+    },
+    {
+      "step": 3,
+      "title": "Filing & Submission",
+      "description": "File all returns and documents with respective authorities"
+    },
+    {
+      "step": 4,
+      "title": "Compliance Calendar",
+      "description": "Provide ongoing compliance calendar for future requirements"
+    }
+  ],
+  "documents": [
+    "Financial Statements",
+    "Board Resolutions",
+    "Audit Report",
+    "Annual Return Forms",
+    "Director Details",
+    "Share Transfer Documents"
+  ],
+  "benefits": [
+    "Avoid penalties and legal issues",
+    "Maintain good standing with authorities",
+    "Ensure regulatory compliance",
+    "Professional compliance management",
+    "Timely filing of all returns",
+    "Expert guidance on requirements"
+  ],
+  "eligibility": [
+    "Private Limited Companies",
+    "Public Limited Companies",
+    "One Person Companies",
+    "Limited Liability Partnerships",
+    "Section 8 Companies"
+  ],
+  "faqs": [
+    {
+      "question": "What are the key annual compliances for a private limited company?",
+      "answer": "Key compliances include filing annual returns (MGT-7), financial statements (AOC-4), conducting board meetings, maintaining statutory registers, and getting accounts audited if required."
+    },
+    {
+      "question": "What happens if annual compliances are not filed on time?",
+      "answer": "Late filing attracts penalties, additional fees, and may lead to prosecution or striking off of the company from the registrar."
+    },
+    {
+      "question": "Can you help with penalty mitigation for late filings?",
+      "answer": "Yes, we assist with penalty mitigation applications and represent clients before authorities to minimize penalties for late compliances."
+    }
+  ]
+}

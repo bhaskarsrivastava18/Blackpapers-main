@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Company Registration Services in India | BlackPapers",
+    "description": "Expert company registration services for Private Limited, LLP, Partnership, and Sole Proprietorship. Quick, reliable, and 100% compliant.",
+    "keywords": "company registration, private limited company, LLP registration, partnership firm, sole proprietorship"
+  },
+  "service": {
+    "title": "Company Registration",
+    "description": "Complete business setup and registration services for Private Limited, LLP, Partnership, and Sole Proprietorship",
+    "price": "Starting ₹5,999",
+    "duration": "7-15 days",
+    "rating": 4.9,
+    "overview": "Starting a business in India requires proper legal registration to ensure compliance and credibility. Our company registration services cover all types of business entities including Private Limited Companies, Limited Liability Partnerships (LLP), Partnership Firms, and Sole Proprietorships. We handle the entire process from name reservation to certificate issuance.",
+    "steps": [
+      "Business name availability check and reservation",
+      "Preparation and filing of incorporation documents",
+      "Digital Signature Certificate (DSC) procurement",
+      "Director Identification Number (DIN) application",
+      "MOA and AOA drafting and filing",
+      "Certificate of Incorporation issuance"
+    ],
+    "documents": [
+      "PAN Card of all directors/partners",
+      "Aadhaar Card of all directors/partners",
+      "Passport size photographs",
+      "Address proof of registered office",
+      "Utility bills (electricity/water/gas)",
+      "NOC from property owner"
+    ],
+    "eligibility": [
+      "Minimum 2 directors for Private Limited Company",
+      "Minimum 2 partners for LLP",
+      "Indian resident or NRI can be director/partner",
+      "Registered office address in India required"
+    ],
+    "benefits": [
+      "Limited liability protection",
+      "Separate legal entity status",
+      "Easy access to funding and loans",
+      "Tax benefits and deductions",
+      "Enhanced business credibility",
+      "Perpetual succession"
+    ],
+    "faqs": [
+      {
+        "question": "What is the minimum capital required for company registration?",
+        "answer": "There is no minimum capital requirement for Private Limited Company registration in India. You can start with as low as ₹1,000."
+      },
+      {
+        "question": "How long does the registration process take?",
+        "answer": "Typically, company registration takes 7-15 working days from the date of application submission, provided all documents are in order."
+      },
+      {
+        "question": "Can NRIs register a company in India?",
+        "answer": "Yes, NRIs can register a company in India. However, at least one director must be an Indian resident or obtain a Director Identification Number (DIN)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+Starting generation of all 41 batches...
+========================
+RUNNING BATCH 0
+========================
+◇ injected env (1) from .env // tip: ⌘ override existing { override: true }
+
+=== STARTING BATCH 0 (10 services) ===
+
+Skipping Company Registration: File already exists.
+Skipping LLP Registration: File already exists.
+Skipping Public Limited Company Registration: File already exists.
+Skipping One Person Company Registration: File already exists.
+Skipping Partnership Firm Registration: File already exists.
+Skipping Sole Proprietorship Registration: File already exists.
+./scripts/run_all_batches.sh: line 3: 54741 Terminated: 15          node scripts/generate_blogs.mjs $i
+Batch 0 completed. Waiting 30 seconds before next batch to prevent rate limits...

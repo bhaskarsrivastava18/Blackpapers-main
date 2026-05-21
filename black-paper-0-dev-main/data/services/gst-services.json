@@ -1,0 +1,76 @@
+{
+  "title": "GST Services",
+  "slug": "gst-services",
+  "description": "Complete GST registration, filing, and compliance services to help your business navigate India's goods and services tax system.",
+  "shortDescription": "Comprehensive GST registration and compliance",
+  "price": "Starting from ₹5,000",
+  "duration": "7-15 days",
+  "category": "Tax Services",
+  "features": [
+    "GST Registration",
+    "Monthly Return Filing",
+    "Annual Return Filing",
+    "GST Audit",
+    "Input Tax Credit Optimization",
+    "GST Refund Processing"
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "GST Assessment",
+      "description": "Evaluate business requirements and GST applicability"
+    },
+    {
+      "step": 2,
+      "title": "Registration Process",
+      "description": "Complete GST registration with all required documents"
+    },
+    {
+      "step": 3,
+      "title": "Compliance Setup",
+      "description": "Set up systems for regular GST return filing and compliance"
+    },
+    {
+      "step": 4,
+      "title": "Ongoing Support",
+      "description": "Provide monthly filing support and compliance monitoring"
+    }
+  ],
+  "documents": [
+    "PAN Card",
+    "Aadhaar Card",
+    "Business Registration Certificate",
+    "Bank Account Details",
+    "Address Proof",
+    "Authorized Signatory Details"
+  ],
+  "benefits": [
+    "Legal compliance with GST laws",
+    "Claim input tax credits",
+    "Avoid penalties and interest",
+    "Professional GST management",
+    "Timely return filing",
+    "Expert guidance on GST matters"
+  ],
+  "eligibility": [
+    "Businesses with turnover > ₹40 lakhs",
+    "Inter-state suppliers",
+    "E-commerce operators",
+    "Voluntary registration applicants",
+    "Service providers"
+  ],
+  "faqs": [
+    {
+      "question": "Who needs to register for GST?",
+      "answer": "Businesses with annual turnover exceeding ₹40 lakhs (₹20 lakhs for northeastern states) must register for GST. E-commerce operators and inter-state suppliers must register regardless of turnover."
+    },
+    {
+      "question": "What are the GST return filing deadlines?",
+      "answer": "GSTR-1 is due by 11th of the following month, GSTR-3B by 20th of the following month, and annual return GSTR-9 by 31st December of the following financial year."
+    },
+    {
+      "question": "How can I optimize my input tax credit?",
+      "answer": "We help optimize ITC by ensuring proper documentation, timely filing of returns, reconciliation of purchases, and claiming all eligible credits under GST law."
+    }
+  ]
+}

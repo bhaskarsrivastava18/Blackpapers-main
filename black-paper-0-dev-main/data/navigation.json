@@ -1,0 +1,64 @@
+{
+  "logo": {
+    "text": "BlackPapers",
+    "abbreviation": "BP"
+  },
+  "items": [
+    {
+      "label": "Services",
+      "href": "/services",
+      "children": [
+        {
+          "label": "Company Registration",
+          "href": "/services/company-registration",
+          "description": "Complete business setup and registration services"
+        },
+        {
+          "label": "Trademark Filing",
+          "href": "/services/trademark-filing",
+          "description": "Protect your brand with trademark registration"
+        },
+        {
+          "label": "Tax Advisory",
+          "href": "/services/tax-advisory",
+          "description": "Expert tax planning and advisory services"
+        },
+        {
+          "label": "Audit Services",
+          "href": "/services/audit-services",
+          "description": "Comprehensive audit and assurance services"
+        },
+        {
+          "label": "Annual Compliances",
+          "href": "/services/annual-compliances",
+          "description": "Stay compliant with annual filing requirements"
+        },
+        {
+          "label": "GST Services",
+          "href": "/services/gst-services",
+          "description": "Complete GST registration and compliance"
+        }
+      ]
+    },
+    {
+      "label": "Resources",
+      "href": "/resources"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    },
+    {
+      "label": "About Us",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "cta": {
+    "text": "Get Started",
+    "href": "/contact"
+  }
+}

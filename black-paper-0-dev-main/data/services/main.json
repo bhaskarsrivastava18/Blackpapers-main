@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Professional CA Services in India | BlackPapers",
+    "description": "Comprehensive chartered accountancy services including company registration, trademark filing, tax advisory, audit services, and compliance management.",
+    "keywords": "CA services, company registration, trademark filing, tax advisory, audit services, compliance"
+  },
+  "hero": {
+    "title": "Our Expert Services",
+    "description": "Comprehensive financial and compliance solutions tailored for your business success",
+    "searchPlaceholder": "Search services..."
+  },
+  "categories": [
+    {
+      "title": "Registrations & Renewals",
+      "description": "Complete business setup and registration services",
+      "services": ["company-registration", "trademark-filing", "fssai-registration"]
+    },
+    {
+      "title": "Compliances & Tax Services",
+      "description": "Ongoing compliance and tax advisory services",
+      "services": ["annual-compliances", "gst-services", "income-tax-services"]
+    }
+  ]
+}
